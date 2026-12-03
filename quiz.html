@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What should I look into first? | After the Bell</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="quiz.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="index.html">After the Bell</a>
+      <ul><li><a href="index.html">Home</a></li><li><a href="information.html">Information</a></li><li><a href="quiz.html" aria-current="page">Quiz</a></li></ul>
+    </nav>
+  </header>
+  <main id="main" class="wrap interior">
+    <h1>What should I look into first?</h1>
+    <p class="intro">Answer based on what you could realistically do after graduation. You’ll get a place to start and something concrete to check this week.</p>
+    <noscript><p>Turn on JavaScript to take the quiz, or <a href="information.html">explore the information page</a>.</p></noscript>
+    <form id="quiz" class="quiz" hidden>
+      <div id="questions"></div>
+      <button class="button" type="submit">See my next step</button>
+    </form>
+    <section id="result" class="result" aria-labelledby="result-title" hidden>
+      <h2 id="result-title" tabindex="-1"></h2>
+      <div id="matches"></div>
+      <div id="next-check" class="next-check"></div>
+      <div class="actions">
+        <button class="button secondary" id="retake" type="button">Retake quiz</button>
+        <a class="button" href="information.html">Review the information</a>
+      </div>
+    </section>
+    <details class="quiz-method">
+      <summary>How the quiz works</summary>
+      <p>Your answers can point toward more than one route. The quiz puts extra weight on practical needs, like earning a paycheck, and shows close options together. Your last answer picks the homework you’ll see with your result. Use the result to make a shortlist, then check the details with the school or employer.</p>
+    </details>
+  </main>
+  <footer class="wrap">After the Bell · Dash Walpert</footer>
+</body>
+</html>
