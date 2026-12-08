@@ -122,7 +122,7 @@ form.addEventListener("submit", (event) => {
   }).sort((a, b) => b.points - a.points);
   const recommended = ranked.filter((path) => ranked[0].points - path.points <= 1);
 
-  resultTitle.textContent = recommended.length === 1 ? "A route worth checking first" : "Routes worth comparing";
+  resultTitle.textContent = recommended.length === 1 ? "Where to start" : "Options to compare";
   const list = document.createElement("ul");
   list.className = "matches";
   for (const path of recommended) {
