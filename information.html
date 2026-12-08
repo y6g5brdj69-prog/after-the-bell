@@ -22,7 +22,29 @@
       <section id="cost">
         <h2>Costs and financial aid</h2>
         <p>When you get your aid offers, start with what you’d actually pay. Add tuition, fees, housing, and transportation. Subtract grants and scholarships, then write down how much you’d still have to borrow. Ask which aid carries over to sophomore year.</p>
-        <p><strong>Put two offers side by side.</strong> Say one school costs $22,000 and offers $15,000 in grants. You’re left with $7,000. Another costs $15,000 and offers $5,000 in grants, leaving you with $10,000. Which would you have guessed was cheaper before opening the offers?</p>
+        <figure class="aid-chart" aria-labelledby="aid-chart-title">
+          <figcaption id="aid-chart-title">
+            <strong>Put two offers side by side</strong>
+            <span>Example first-year costs after grants</span>
+          </figcaption>
+          <ul class="aid-legend" aria-hidden="true">
+            <li><span class="aid-swatch grant"></span> Covered by grants</li>
+            <li><span class="aid-swatch net"></span> Left to pay</li>
+          </ul>
+          <ul class="aid-rows">
+            <li>
+              <strong>School A · $22,000 total</strong>
+              <div class="aid-bar" style="--grant-units: 15; --net-units: 7" aria-hidden="true"><span class="grant"></span><span class="net"></span></div>
+              <span>$15,000 in grants · <b>$7,000 left to pay</b></span>
+            </li>
+            <li>
+              <strong>School B · $15,000 total</strong>
+              <div class="aid-bar" style="--grant-units: 5; --net-units: 10" aria-hidden="true"><span class="grant"></span><span class="net"></span></div>
+              <span>$5,000 in grants · <b>$10,000 left to pay</b></span>
+            </li>
+          </ul>
+          <p>School A lists a higher price, but costs $3,000 less after grants.</p>
+        </figure>
         <p class="source-note"><a href="https://studentaid.gov/articles/evaluating-financial-aid-offers/">Federal Student Aid guide to evaluating aid offers</a></p>
       </section>
       <section id="programs">
