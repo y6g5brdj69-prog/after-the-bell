@@ -34,11 +34,7 @@ h1 { font: bold clamp(2.6rem, 6vw, 5rem)/1.03 Georgia, serif; letter-spacing: -.
 h2 { font-size: clamp(1.35rem, 3vw, 1.85rem); }
 .eyebrow, footer, .source-note { color: var(--soft); font-size: .94rem; }
 .eyebrow { font-weight: 700; }
-.hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; gap: 2.5rem; padding-block: clamp(2.5rem, 6vw, 5rem); }
-.site-photo { margin: 0; }
-.site-photo img { display: block; width: 100%; height: auto; border-radius: .35rem; }
-.site-photo figcaption { margin-top: .45rem; color: var(--soft); font-size: .9rem; line-height: 1.45; }
-.workshop-photo { width: min(100%, 30rem); margin: 0 0 1.15rem; }
+.hero { max-width: 52rem; padding-block: clamp(2.5rem, 6vw, 5rem); }
 blockquote { margin: 0; }
 .feature { margin: 0 0 2.5rem; padding: 1.2rem clamp(1.15rem, 4vw, 2.1rem); background: var(--tint); border-left: .25rem solid var(--green); border-radius: 0 .65rem .65rem 0; }
 .feature p { font: clamp(1.2rem, 2.5vw, 1.5rem)/1.4 Georgia, serif; }
@@ -87,7 +83,3 @@ legend { font-weight: 750; padding-inline: .3em; }
 .quiz-method summary { cursor: pointer; font-weight: 650; }
 .quiz-method p { margin-top: .55rem; }
 footer { border-top: 1px solid var(--line); padding-block: 1rem 2rem; }
-
-@media (max-width: 42rem) {
-  .hero { grid-template-columns: 1fr; gap: 1.5rem; }
-}
